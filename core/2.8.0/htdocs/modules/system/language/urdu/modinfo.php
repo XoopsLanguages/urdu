@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'سائٹ نیویگیشن کے لیے ب
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'زبانوں کا انتظام فعال کریں');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'لوکیل رجسٹری، زبان کے پیکجز، ہیلتھ چیکس، اور سائٹ ترجمہ اوور رائیڈز کا انتظام کریں۔');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'براؤزر کی زبان میں آغاز کریں');
 define('_MI_SYSTEM_BNAME14', 'زبان تبدیل کرنے والا');

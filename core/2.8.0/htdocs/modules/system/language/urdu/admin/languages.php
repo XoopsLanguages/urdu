@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'جھنڈا (اختیاری)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'خودکار جھنڈا (زبان کی بنیاد پر)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'جھنڈا خودکار طور پر مقرر ہوتا ہے۔ اسے بدلنے کے لیے images/flags سے کوئی مقامی PNG منتخب کریں، یا خودکار انتخاب بحال کرنے کے لیے فائل کا نام مٹا دیں۔');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'جھنڈا خودکار طور پر مقرر ہوتا ہے۔ images/flags سے کوئی دوسرا منتخب کریں، یا واپس جانے کے لیے خودکار جھنڈا چنیں۔');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'ڈاؤن لوڈ کے نتائج');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'ڈاؤن لوڈ اور انسٹال ہو گیا');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP براؤزر کو بھیج دی گئی (انسٹال نہیں ہوئی)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d سورس فائلیں اپ ڈی�
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'کوڈ کا پیش منظر');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'زبان کے نام یا کوڈ سے فلٹر کریں');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'منتخب (پوشیدہ قطاروں سمیت):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'نئے زائرین کو ان کے براؤزر کی زبان دکھائیں، اگر وہ یہاں فعال ہو');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'ورنہ نئے زائرین طے شدہ زبان دیکھتے ہیں۔ زبان کے بلاک اور صارف کے پروفائل کی زبان کو ہمیشہ ترجیح حاصل ہوتی ہے۔');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'ترجمے کا کیش صاف کریں');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'دستی ترامیم کے بعد ترجمے تازہ کریں۔ یہ Smarty کے رینڈر شدہ آؤٹ پٹ کا تمام کیش بھی صاف کرتا ہے۔');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'ترجمے اور Smarty کے رینڈر شدہ آؤٹ پٹ کے کیش صاف کر دیے گئے۔');
