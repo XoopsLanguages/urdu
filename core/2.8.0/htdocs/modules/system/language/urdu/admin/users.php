@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s صارفین ملے');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'ایسا کوئی صارف نہیں');
+
+// ---- scaffolded for [urdu] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'ای میل پتہ درست نہیں ہے');

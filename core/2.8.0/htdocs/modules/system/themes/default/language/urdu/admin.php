@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'اگر آپ کو XOOPS استعمال کرنے ک
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer پیکجز');
 
+
+// ---- scaffolded for [urdu] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'ایڈیٹرز');
+define('_OXYGEN_DARK_MODE', 'ڈارک موڈ');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'کوئی شائع شدہ سیکیورٹی ایڈوائزری انسٹال شدہ ورژن پر لاگو نہیں ہوتی (Packagist سے چیک کیا گیا)۔');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'ایڈوائزری کی جانچ دستیاب نہیں۔');

@@ -33,7 +33,7 @@ define('_BANNERS_FINISHED', 'ختم شدہ بینرز');
 define('_BANNERS_STARTED', 'شروع کی تاریخ');
 define('_BANNERS_ENDED', 'ختم کی تاریخ');
 define('_BANNERS_MAIL_SUBJECT', '%s پر آپ کے بینر کے اعداد و شمار');
-define('_BANNERS_MAIL_MESSAGE', '%s پر منتخب بینر کے لیے دستیاب اعداد و شمار %s :\n\n\nکلائنٹ کا نام: %s\nبینر ID: %s\nبینر کی تصویر: %s\nبینر URL: %s\n\nخریدے گئے امپریشنز: %s\nمکمل امپریشنز: %s\nباقی امپریشنز: %s\nموصولہ کلکس: %s\nکلکس فیصد: %f \n\n\nرپورٹ تیار کی گئی: %s');
+define('_BANNERS_MAIL_MESSAGE', '%s پر منتخب بینر کے لیے دستیاب اعداد و شمار :\n\n\nکلائنٹ کا نام: %s\nبینر ID: %s\nبینر کی تصویر: %s\nبینر URL: %s\n\nخریدے گئے امپریشنز: %s\nمکمل امپریشنز: %s\nباقی امپریشنز: %s\nموصولہ کلکس: %s\nکلکس فیصد: %f \n\n\nرپورٹ تیار کی گئی: %s');
 define('_BANNERS_MAIL_NOT_OK', 'آپ کا ای میل بھیجنے میں خرابی آئی۔ براہ کرم ویب ماسٹر سے رابطہ کریں۔');
 define('_BANNERS_MAIL_OK', 'منتخب بینر کے دستیاب اعداد و شمار آپ کے اکاؤنٹ ای میل پتے پر بھیج دیے گئے ہیں۔');
 define('_BANNERS_MAIL_ERROR', 'کلائنٹ %s کے ساتھ کوئی ای میل نہیں ہے۔<br>براہ کرم ایڈمنسٹریٹر سے رابطہ کریں');
@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>معذرت، Flash (.swf) فائلیں اب تعا
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'اشتہاری پینل سے لاگ آؤٹ ہو گئے');
+
+// ---- scaffolded for [urdu] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'بینر کلائنٹ ایریا سے لاگ آؤٹ کریں؟');
+define('_BANNERS_LOGGED_OUT', 'آپ بینر کلائنٹ ایریا سے لاگ آؤٹ ہو گئے ہیں۔');
+define('_BANNERS_SEND_STATS_CONFIRM', 'بینر %d کے اعداد و شمار اپنے اکاؤنٹ کے ای میل پتے پر بھیجیں؟');

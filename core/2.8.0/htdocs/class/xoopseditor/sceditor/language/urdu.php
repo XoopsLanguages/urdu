@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'چوڑائی:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'اونچائی:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'ویکی لنک');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'ویکی صفحہ:');
+
+// ---- scaffolded for [urdu] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 آڈیو');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 کا URL (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'تصویر اپ لوڈ نہیں ہو سکی:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'تصویر اس تصویری زمرے کی اجازت سے بڑی ہے۔');

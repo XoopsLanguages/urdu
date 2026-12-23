@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'ٹیبل چیک کریں');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'ٹیبل کا تجزیہ کریں');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'ریکارڈز');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'ٹیبل کو بہتر بنائیں');
+
+// ---- scaffolded for [urdu] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'ڈمپ ڈائریکٹری بنائی یا محفوظ نہیں کی جا سکی، اس لیے کوئی ڈمپ نہیں لکھا گیا۔');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'ڈمپ لکھ دیا گیا، لیکن اس کی اجازتیں صرف مالک تک (0600) محدود نہیں کی جا سکیں۔ فائل کو سرور پر چھوڑنے سے پہلے اسے چیک کریں۔');

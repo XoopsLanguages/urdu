@@ -11,7 +11,7 @@ define('_AM_TH_ایجنٹ', 'AGENT');
 define('_AM_TH_TYPE', 'قسم');
 define('_AM_TH_DESCRIPTION', 'تفصیل');
 define('_AM_TH_BADIPS','خراب IPs<br>_<br><span style="font-weight:normal;">ہر ایک کو IP ایک لائن<br>خالی لکھیں یعنی تمام IPs کی اجازت ہے</span>');
-define('_AM_TH_GROUP1IPS','گروپ کے لیے اجازت یافتہ IPs=1<br><br><span style="font-weight:normal;">ہر ایک IP ایک لائن لکھیں۔<br>192.168۔ یعنی 192.168.*<br>خالی کا مطلب ہے تمام IPs کی اجازت ہے</span>');
+define('_AM_TH_GROUP1IPS','گروپ=1 کے لیے اجازت یافتہ IPs<br><br><span style="font-weight:normal;">ہر سطر میں ایک پتہ یا سابقہ درج کریں۔ سابقے نقطے یا کولن پر ختم ہوتے ہیں (192.168. یا 2001:db8:)۔<br>اپنا موجودہ IP شامل کریں یا تمام IPs کی اجازت دینے کے لیے خالی چھوڑ دیں۔</span>');
 define('_AM_LABEL_COMPACTLOG', 'کمپیکٹ لاگ');
 define('_AM_BUTTON_COMPACTLOG', 'کمپیکٹ کریں!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'ڈپلیکیٹڈ (IP، قسم) ریکارڈز ہٹا دیے جائیں گے۔');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'آخری گھنٹہ');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [urdu] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'کوئی بھی فہرست محفوظ نہیں ہوئی۔ گروپ 1 کے درست پتے یا سابقے درج کریں جن میں آپ کا موجودہ IP شامل ہو، یا تمام IPs کی اجازت دینے کے لیے فیلڈ خالی چھوڑ دیں۔');

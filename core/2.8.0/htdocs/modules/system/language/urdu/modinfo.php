@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'ذاتی پیغام');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'مینو سسٹم کو فعال کریں۔');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'سائٹ نیویگیشن کے لیے بلٹ ان مینو مینجمنٹ سسٹم کو فعال کریں۔');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'زبانوں کا انتظام فعال کریں');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'لوکیل رجسٹری، زبان کے پیکجز، ہیلتھ چیکس، اور سائٹ ترجمہ اوور رائیڈز کا انتظام کریں۔');
 define('_MI_SYSTEM_BNAME14', 'زبان تبدیل کرنے والا');

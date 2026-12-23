@@ -174,8 +174,8 @@ define('_MD_AM_DTPLSETDSC', '');
 define('_MD_AM_SSLLINK', 'SSL لاگ ان صفحے کا URL');
 define('_MD_AM_SSLLINKDSC', '');
 define('_MD_AM_MAILER', 'ای میل ترتیب');
-define('_MD_AM_MAILER_MAIL', '');
-define('_MD_AM_MAILER_SENDMAIL', '');
+define('_MD_AM_MAILER_MAIL', 'PHP mail()');
+define('_MD_AM_MAILER_SENDMAIL', 'sendmail');
 define('_MD_AM_MAILER_', '');
 define('_MD_AM_MAILFROM', 'From پتہ');
 define('_MD_AM_MAILFROMDESC', '');
@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'دو مرحلہ توثیق');
 define('_MD_AM_TWOFACTORMODEDSC', 'بند ہر دوسرے عنصر کے چیلنج کو روک دیتا ہے جبکہ ہر رکن کے اندراج کو برقرار رکھتا ہے۔ اختیاری ارکان کو تصدیقی ایپ یا ای میل کوڈز اندراج کرنے کی اجازت دیتا ہے، اور پہلے سے اندراج شدہ ارکان کو چیلنج کرتا ہے۔');
 define('_MD_AM_TWOFACTORMODE_OFF', 'بند (روکا گیا)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'اختیاری');
+
+// ---- scaffolded for [urdu] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'ایڈیٹرز');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor ٹول بار کے بٹن');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'SCEditor ٹول بار میں دکھائے جانے والے بٹن۔ وہ اپنی معیاری ترتیب اور گروپ بندی برقرار رکھتے ہیں؛ کسی بٹن کو چھپانے کے لیے اس کا انتخاب ہٹا دیں۔ mp3 بٹن صرف اسی وقت نظر آتا ہے جب textsanitizer کی config.php (xoops_data/configs/textsanitizer/) میں mp3 ایکسٹینشن آن ہو۔');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor پلگ اِنز');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'لوڈ کیے جانے والے اختیاری SCEditor پلگ اِنز: autosave (نہ بھیجا گیا متن بحال کرتا ہے)، autoyoutube (چسپاں کیے گئے YouTube لنکس کو ویڈیو میں بدلتا ہے)، plaintext (سادہ متن کے طور پر چسپاں کرنا)، undo (کالعدم/بحال کرنے کی تاریخ)۔');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'SCEditor میں ایموٹیکونز فعال کریں؟');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'ایموٹیکون کا بٹن دکھاتا ہے اور ٹائپ کرتے وقت سمائلی کوڈز کو تصاویر میں بدل دیتا ہے۔ سمائلیز سسٹم > سمائلیز سے آتی ہیں۔');
+define('_MD_AM_SCEDITOR_RESIZE', 'SCEditor کا سائز بدلنے کی اجازت دیں؟');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'صارفین کو نچلا کنارہ کھینچ کر ایڈیٹر کا سائز بدلنے دیتا ہے۔');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'SCEditor کو مواد کے ساتھ بڑھنے دیں؟');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'متن بڑھنے کے ساتھ ایڈیٹر کو خودکار طور پر لمبا کر دیتا ہے۔');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'SCEditor میں ہجے کی جانچ فعال کریں؟');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'ٹائپ کرتے وقت براؤزر کی ہجے جانچ استعمال کرتا ہے۔');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor کی چوڑائی');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'پہلے سے طے شدہ چوڑائی، مثلاً 100% یا 600px۔ جو ماڈیول اپنی چوڑائی خود مقرر کرتا ہے وہ اسے برقرار رکھتا ہے۔');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor کی اونچائی');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'پہلے سے طے شدہ اونچائی، مثلاً 400px۔ جو ماڈیول اپنی اونچائی خود مقرر کرتا ہے وہ اسے برقرار رکھتا ہے۔');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor تصویر ڈراپ زمرہ');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'اس تصویری زمرے کی ID جو ایڈیٹر میں ڈراپ یا چسپاں کی گئی تصاویر وصول کرتا ہے (دیکھیں سسٹم > تصاویر)۔ 0 اسے بند کر دیتا ہے۔ صرف لاگ ان صارفین جنہیں اس زمرے میں اپ لوڈ کی اجازت ہو، تصاویر ڈراپ کر سکتے ہیں۔');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— سائٹ کی طے شدہ —');

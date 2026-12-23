@@ -12,4 +12,4 @@ define('_CAPTCHA_RULE_CASESENSITIVE', 'کوڈ کیس حساس ہے');
 define('_CAPTCHA_RULE_CASEINSENSITIVE', 'کوڈ کیس غیر حساس ہے');
 define('_CAPTCHA_REFRESH', 'اگر تصویر واضح نہیں تو تازہ کرنے کے لیے کلک کریں۔');
 define('_CAPTCHA_RULE_TEXT', 'اظہار کا نتیجہ درج کریں');
-define('_CAPTCHA_LOADFILEERROR', 'غلطی: %s میں %s کی سطر %s پر فائل %u لوڈ نہیں ہو سکی۔ ');
+define('_CAPTCHA_LOADFILEERROR', 'غلطی: فائل %u لوڈ نہیں ہو سکی، فائل %s میں سطر %s پر۔ ');

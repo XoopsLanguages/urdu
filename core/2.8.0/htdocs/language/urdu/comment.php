@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'تبصرے کو غیر فعال کریں');
 define('_CM_USER', 'نام');
 define('_CM_EMAIL', 'ای میل');
 define('_CM_URL', 'ویب سائٹ');
+
+// ---- scaffolded for [urdu] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'تبصرہ محفوظ نہیں ہو سکا۔');

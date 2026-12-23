@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'لنک');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'آئٹم');
+
+// ---- scaffolded for [urdu] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'کوئی شائع شدہ سیکیورٹی ایڈوائزری انسٹال شدہ ورژن پر لاگو نہیں ہوتی (Packagist سے چیک کیا گیا)۔');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'ایڈوائزری کی جانچ دستیاب نہیں۔');

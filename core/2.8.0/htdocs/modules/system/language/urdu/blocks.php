@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "بلاک 'انتظار کا م�
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'بلاک کی اونچائی (سطریں)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'زبان');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'زبان کی نمائش');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'جھنڈوں کا گرڈ');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'جھنڈے اور مقامی نام');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'صرف مقامی نام');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'ڈراپ ڈاؤن');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'کالم (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'جھنڈے کی چوڑائی پکسلز میں (16–48)');

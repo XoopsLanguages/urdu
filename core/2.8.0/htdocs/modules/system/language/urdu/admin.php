@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'استعمال');
 define('_AM_SYSTEM_ACTIVE', 'فعال');
 define('_AM_SYSTEM_MENUS', 'مینیو');
 define('_AM_SYSTEM_MENUS_DESC', 'سائٹ نیویگیشن مینیو کا نظم کریں۔');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'زبانیں');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'انسٹال شدہ انٹرفیس لوکیلز، زبان کے پیک کی حالت اور سائٹ کے متبادل ترجموں کا نظم کریں۔');

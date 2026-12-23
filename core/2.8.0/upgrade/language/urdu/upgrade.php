@@ -37,3 +37,6 @@ define('_CONTINUE', 'جاری رکھیں');
 define('XOOPS_ERROR_ENCOUNTERED', 'غلطی');
 define('XOOPS_ERROR_SEE_BELOW', 'پیغامات کے لیے نیچے دیکھیں۔');
 define('_FILE_ACCESS_ERROR', 'فائل تک رسائی نہیں ہو سکی %s');
+
+// ---- scaffolded for [urdu] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'نیویگیشن تبدیل کریں');

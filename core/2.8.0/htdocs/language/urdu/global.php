@@ -277,3 +277,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', '1');
 }
+
+// ---- scaffolded for [urdu] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'پاس ورڈ دکھائیں');
+define('_HIDE_PASSWORD', 'پاس ورڈ چھپائیں');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'اکاؤنٹ محفوظ نہیں ہوا: اس کی موجودہ سطح پڑھی نہیں جا سکی۔ براہ کرم دوبارہ کوشش کریں۔');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'اکاؤنٹ فعال نہیں ہوا: اس کے یاد رکھے گئے آلات بھلائے نہیں جا سکے۔ براہ کرم دوبارہ کوشش کریں۔');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'اکاؤنٹ محفوظ نہیں ہوا: اس دوران کسی اور نے اس کی سطح تبدیل کر دی۔ اکاؤنٹ دوبارہ لوڈ کریں اور پھر کوشش کریں۔');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'اکاؤنٹ محفوظ نہیں ہو سکا۔');

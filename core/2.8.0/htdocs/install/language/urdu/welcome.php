@@ -19,7 +19,7 @@ $content = '
 <h3>تقاضے</h3>
 <ul>
     <li>WWW سرور (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>، IIS، وغیرہ)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 یا اس سے زیادہ، 8.4+ تجویز کردہ</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 یا اس سے زیادہ، 8.5+ تجویز کردہ</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 یا اس سے زیادہ، 8.4.5+ تجویز کردہ </li>
 </ul>
 <h3>آپ سے پہلے install</h3>

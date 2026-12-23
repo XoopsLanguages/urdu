@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'اوہ');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [urdu] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'پاس ورڈ دکھائیں');
+define('ADMIN_HIDE_PASSWORDS', 'پاس ورڈ چھپائیں');
+define('ERR_PASSWORD_CHARACTER', 'پاس ورڈ میں ایسا حرف ہے جو استعمال نہیں کیا جا سکتا۔');
+define('TOGGLE_NAVIGATION', 'نیویگیشن تبدیل کریں');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'اس فولڈر میں XOOPS لائبریریاں انسٹال نہیں ہیں: vendor/autoload.php یا XMF لائبریری موجود نہیں۔ ریلیز پیکیج استعمال کریں جس میں یہ شامل ہیں، یا سورس کوڈ کے روٹ فولڈر میں "composer install" چلائیں۔');
