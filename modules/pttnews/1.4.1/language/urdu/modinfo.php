@@ -1,0 +1,40 @@
+<?php
+
+define('_MI_PTTNEWS_NAME', 'PTT News');
+define('_MI_PTTNEWS_DESC', 'Parallel Translation Tables استعمال کرنے والی کثیر لسانی خبریں');
+define('_MI_PTTNEWS_MENU_HOME', 'ڈیش بورڈ');
+define('_MI_PTTNEWS_MENU_NEWS', 'خبریں');
+define('_MI_PTTNEWS_MENU_CATEGORIES', 'زمرے');
+define('_MI_PTTNEWS_MENU_ARTICLES', 'مضامین');
+define('_MI_PTTNEWS_MENU_LANGUAGES', 'مواد کی زبانیں');
+define('_MI_PTTNEWS_LANG', 'متبادل زبان');
+define('_MI_PTTNEWS_LANG_DESC', 'وہ لوکیل جو منتخب زبان میں ترجمہ نہ ہونے پر استعمال ہوتا ہے۔');
+define('_MI_PTTNEWS_TPL_ADMIN_INDEX', 'PTT News انتظامی فہرست');
+define('_MI_PTTNEWS_TPL_ADMIN_CATEGORIES', 'PTT News زمرہ جات کا انتظام');
+define('_MI_PTTNEWS_TPL_ADMIN_ARTICLES', 'PTT News مضامین کا انتظام');
+define('_MI_PTTNEWS_TPL_INDEX', 'PTT News مضامین کی فہرست');
+define('_MI_PTTNEWS_TPL_ADMIN_LOCALES', 'PTT News مواد کی زبانوں کا انتظام');
+define('_MI_PTTNEWS_TPL_ARTICLE', 'PTT News مضمون کی تفصیل');
+define('_MI_PTTNEWS_TPL_CATEGORY', 'PTT News زمرے کا منظر');
+define('_MI_PTTNEWS_TPL_BLOCK_RECENT', 'PTT News حالیہ مضامین کا بلاک');
+define('_MI_PTTNEWS_TPL_BLOCK_LANGUAGES', 'PTT News مواد کی زبانوں کا بلاک');
+define('_MI_PTTNEWS_BLOCK_RECENT', 'PTT News کے حالیہ مضامین');
+define('_MI_PTTNEWS_BLOCK_RECENT_DESC', 'منتخب مواد کی زبان میں PTT News کے حال ہی میں شائع شدہ مضامین دکھاتا ہے۔');
+define('_MI_PTTNEWS_BLOCK_RECENT_LIMIT', 'مضامین کی تعداد');
+define('_MI_PTTNEWS_BLOCK_LANGUAGES', 'PTT News مواد کی زبانیں');
+define('_MI_PTTNEWS_BLOCK_LANGUAGES_DESC', 'ویب سائٹ کی زبان بدلے بغیر PTT News کی فعال مواد زبانوں کے لنکس۔');
+define('_MI_PTTNEWS_MENU_PERMISSIONS', 'اجازتیں');
+define('_MI_PTTNEWS_MENU_ABOUT', 'تعارف');
+define('_MI_PTTNEWS_ACTION_STYLE', 'انتظامی کارروائی کے لنکس');
+define('_MI_PTTNEWS_ACTION_STYLE_DESC', 'انتظامی جدولوں میں ترمیم / حذف / کلون اور ہاں / نہیں کو آئیکن یا متن کی صورت میں دکھائیں۔');
+define('_MI_PTTNEWS_ACTION_STYLE_ICONS', 'آئیکنز');
+define('_MI_PTTNEWS_ACTION_STYLE_TEXT', 'متن');
+define('_MI_PTTNEWS_SAMPLE_BUTTONS', 'نمونہ ڈیٹا کے بٹن دکھائیں');
+define('_MI_PTTNEWS_SAMPLE_BUTTONS_DESC', 'ڈیش بورڈ پر نمونہ ڈیٹا کے درآمد / برآمد / صاف کرنے کے بٹن دکھائیں۔');
+define('_MI_PTTNEWS_TPL_ADMIN_ACTIONS', 'PTT News انتظامی کارروائی کے لنکس');
+// 1.4.1
+define('_MI_PTTNEWS_TPL_ADMIN_TOGGLE', 'PTT News انتظامی آن/آف سوئچ');
+define('_MI_PTTNEWS_EDITOR_ADMIN', 'ایڈمن ایڈیٹر');
+define('_MI_PTTNEWS_EDITOR_ADMIN_DESC', 'انتظامی حصے میں مضامین کے متن اور زمرہ جات کی تفصیل کے لیے ایڈیٹر۔');
+define('_MI_PTTNEWS_EDITOR_USER', 'صارف ایڈیٹر');
+define('_MI_PTTNEWS_EDITOR_USER_DESC', 'ویب سائٹ سے بھیجے گئے مواد کے لیے ایڈیٹر۔');
